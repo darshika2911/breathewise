@@ -4,6 +4,7 @@
 **Team:** we bear bears  
 **Hackathon:** AWS Builder Center — Winter Hacks 2026  
 **Repository:** https://github.com/darshika2911/breathewise
+live demo- https://breathewise.amplify.app (deployed via AWS Amplify from a mirror fork)
 
 BreatheWise helps people plan outdoor practice during changing winter air-quality and weather conditions. It combines environmental information, hourly forecasts, nearby sports-ground discovery and ground-comparison functionality.
 
